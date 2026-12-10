@@ -1,2 +1,3 @@
-# Audit Tool update. The app reads the version line. The setup name is fixed.
-2.5.8
+# Audit Tool update. The app reads the version line, then the setup line.
+3.1.0
+setup: AuditTool
